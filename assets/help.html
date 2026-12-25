@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Karate help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Karate help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#keys">Keys</a></li>
+<li><a href="#rules">Rules</a></li>
+<li><a href="#kinds-of-matches">Kinds of matches</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Karate by ear</a></li>
+</ul>
+</nav>
+<p>A karate tournament on a mat of lights, in the style of old LED handhelds. Find your distance by ear, tag your opponent, and guard before their tag lands. The first to 5 points wins a bout. You can play it entirely by ear. Sighted players get a mat made of lights. Both play the same game by the same rules. It is an abstract arcade game with rules of its own, and it does not teach real karate.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-karate/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it.</p>
+<p>To run from the source code instead, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
+<p>New to the game? Open Practice, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the whole game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<ol><li>Press the Space bar to start a bout. Two low notes say get ready, and a bell says go.</li>
+<li>Walk with the arrow keys toward the wooden tap. One bell after it means that your long tag reaches. Two bells mean that the quick one does too.</li>
+<li>Press the Space bar for a quick tag, or Z for a long tag.</li>
+<li>When you hear a rising sound, your opponent is about to tag you. Hold X before it ends.</li>
+<li>After every point, both go back to the start. The get-ready notes tell you when it goes on.</li></ol>
+<h2 id="keys">Keys</h2>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Arrows</th><td>Walk. Hold one to keep going.</td></tr>
+<tr><th scope="row">Space bar</th><td>Start a bout. A quick tag: 1 point, from the next square.</td></tr>
+<tr><th scope="row">Z</th><td>A long tag: 2 points, from up to 2 squares away</td></tr>
+<tr><th scope="row">X</th><td>Guard, as long as you hold it, up to 1.2 seconds</td></tr>
+<tr><th scope="row">C</th><td>A quick step away, or the way of the arrow you hold</td></tr>
+<tr><th scope="row">V</th><td>A feint, with the advanced moves</td></tr>
+<tr><th scope="row">Q and E</th><td>Low and high, with the advanced moves</td></tr>
+<tr><th scope="row">S</th><td>Score</td></tr>
+<tr><th scope="row">L</th><td>Where your opponent is, which of your touches reaches, and where you are</td></tr>
+<tr><th scope="row">P</th><td>What both are doing and their energy</td></tr>
+<tr><th scope="row">T</th><td>Time left</td></tr>
+<tr><th scope="row">K</th><td>Numbers of this match</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the match and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the match, and they work before a bout starts too.</p>
+<h2 id="rules">Rules</h2>
+<ul><li>The mat has 9 columns and 5 rows. You always face your opponent, and nobody can walk through the other.</li>
+<li>The first to 5 points wins the bout. After 90 seconds, the side with more points wins it. After a tie, the next one who scores does.</li>
+<li>Two bouts win the match.</li></ul>
+<table><thead><tr><th scope="col"></th><th scope="col">Reach</th><th scope="col">Windup</th><th scope="col">It can score for</th><th scope="col">Recovery</th><th scope="col">Points</th><th scope="col">Energy</th></tr></thead><tbody><tr><th scope="row">Quick tag</th><td>1 square</td><td>0.25 seconds</td><td>0.10 seconds</td><td>0.30 seconds</td><td>1</td><td>8</td></tr>
+<tr><th scope="row">Long tag</th><td>1 or 2 squares</td><td>0.45 seconds</td><td>0.10 seconds</td><td>0.55 seconds</td><td>2</td><td>18</td></tr></tbody></table>
+<ul><li>Squares are counted diagonally too.</li>
+<li>Windups last longer on every level, for both sides: 2.4 times as long on easy, 1.8 times on standard and 1.4 times on challenging.</li>
+<li>A guard works 0.15 seconds after you press X. After it, you need 0.3 seconds before the next one.</li>
+<li>If both score at the same moment, nobody gets a point, and both go back to the start.</li>
+<li>After a point, the clock stands still until the bell.</li>
+<li>A step takes 0.24 seconds, and a quick step can be used every 0.9 seconds.</li>
+<li>Energy goes from 100 to 0. Everything costs some, and it comes back while you stand or walk.</li></ul>
+<h3 id="the-edge-of-the-mat">The edge of the mat</h3>
+<p>At the edge you hear a thud, and you stop there. Only a new press takes you off the mat. The first time in a bout is a warning. After that, each time gives the other side a point. Holding the key never takes you off.</p>
+<h3 id="advanced-moves">Advanced moves</h3>
+<ul><li>There are two heights. Q is low and E is high. You tag and guard at the height you are at.</li>
+<li>A guard only stops tags at its own height.</li>
+<li>V is a feint. It starts like a quick tag, but its sound drops, and it cannot score.</li>
+<li>The computer uses all of this too, and you hear when it changes its height.</li></ul>
+<h3 id="the-opponents">The opponents</h3>
+<ul><li><strong>Even Tide</strong> keeps a steady rhythm.</li>
+<li><strong>Swift Ember</strong> is quick, and comes to you.</li>
+<li><strong>Still Cedar</strong> guards well, and waits for a mistake.</li>
+<li><strong>Wild Comet</strong> never does the same thing twice.</li></ul>
+<p>They follow the same rules as you, pay the same energy, and react only to what you can be seen and heard doing. Before they react, they need between 0.25 and 0.5 seconds, depending on the level. They do not know which keys you press.</p>
+<h2 id="kinds-of-matches">Kinds of matches</h2>
+<ul><li><strong>Fight the computer:</strong> the first opponent, standard level.</li>
+<li><strong>Easy match:</strong> the same opponent with slower windups.</li>
+<li><strong>Challenging match:</strong> the hardest opponent, with the advanced moves.</li>
+<li><strong>Career:</strong> one opponent after the other, until you lose. It gets harder.</li>
+<li><strong>Two players:</strong> both fight the same opponent, one after the other. The better result wins.</li>
+<li><strong>Custom match:</strong> difficulty, opponent, moves, and more: bouts and their length.</li>
+<li><strong>Practice:</strong> moving around, scoring, reading one windup, reading mixed windups, and sparring. There are no clocks.</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in <code>%APPDATA%\LED Karate</code>.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the arcade sounds and no speech.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono. Mono replaces left and right with ticks that you can count.</li>
+<li>Pulse of the opponent: on or off. When off, you hear only steps, windups and results.</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works, but is never needed. Leaving the window stops the game. When you go on, three ticks count you in.</p>
+<h2 id="by-ear">Playing LED Karate by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-ten-minutes">The first ten minutes</h3>
+<ol><li>In the main menu, open Practice, then Learn the sounds. Play the opponent's pulse, and then the windups.</li>
+<li>Open Moving around. Press Space. Walk until you are in reach, and then around. L tells where your opponent is.</li>
+<li>Open Scoring, and tag the opponent.</li>
+<li>Open Reading one windup. It is the same one, again and again. Press X just before the sound ends. You hear how early or late you were.</li>
+<li>Open Reading mixed windups, and then Sparring.</li></ol>
+<h3 id="where-everything-is">Where everything is</h3>
+<ul><li><strong>Up and down are notes.</strong> If the tap bends up, the opponent is higher up in the picture than you are. If it bends down, lower down. If it does not bend, you are level.</li>
+<li><strong>Left and right are sides,</strong> seen from where you stand.</li>
+<li><strong>Distance is speed,</strong> and the bells after the tap tell which of your tags reaches.</li></ul>
+<h3 id="every-sound">Every sound</h3>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th><th scope="col">In mono</th></tr></thead><tbody><tr><th scope="row">The opponent</th><td>A tap on wood with a note in it</td><td>Ticks tell the side</td></tr>
+<tr><th scope="row">Your long tag reaches</th><td>One bell after the tap</td><td>The same</td></tr>
+<tr><th scope="row">Both tags reach</th><td>Two bells after the tap</td><td>The same</td></tr>
+<tr><th scope="row">Your step</th><td>A bare foot, with the note of the row: low at the bottom, high at the top</td><td>Ticks tell how far from the middle of the mat</td></tr>
+<tr><th scope="row">The opponent is higher up than you</th><td>The note is higher and bends up</td><td>The same</td></tr>
+<tr><th scope="row">The opponent is lower down</th><td>The note is lower and bends down</td><td>The same</td></tr>
+<tr><th scope="row">The opponent is level with you</th><td>The note does not bend</td><td>The same</td></tr>
+<tr><th scope="row">The opponent steps closer</th><td>A step, then a higher note</td><td>Ticks tell the side</td></tr>
+<tr><th scope="row">The opponent steps away</th><td>A step, then a lower note</td><td>Ticks tell the side</td></tr>
+<tr><th scope="row">The opponent takes a quick step</th><td>A rush of air that falls</td><td>Ticks tell the side</td></tr>
+<tr><th scope="row">Windup of a quick tag</th><td>One smooth rise, ending at the tag</td><td>Ticks tell the side</td></tr>
+<tr><th scope="row">Windup of a long tag</th><td>A lower rise in four beats, ending at the tag</td><td>Ticks tell the side</td></tr>
+<tr><th scope="row">Windup of a feint</th><td>It rises like a quick one, then drops</td><td>Ticks tell the side</td></tr>
+<tr><th scope="row">You start a tag</th><td>One short low note, or two for the slow one</td><td>The same</td></tr>
+<tr><th scope="row">You score</th><td>Bright rising bells, one more than the points</td><td>The same</td></tr>
+<tr><th scope="row">The opponent scores</th><td>A thud and falling notes</td><td>The same</td></tr>
+<tr><th scope="row">Your guard stops it</th><td>Two wooden clacks</td><td>The same</td></tr>
+<tr><th scope="row">The opponent's guard stops you</th><td>One dull clank</td><td>The same</td></tr>
+<tr><th scope="row">You miss</th><td>A soft rush of air</td><td>The same</td></tr>
+<tr><th scope="row">The opponent misses</th><td>A thin rush that falls</td><td>The same</td></tr>
+<tr><th scope="row">Your guard goes up or down</th><td>Two soft notes, rising or falling</td><td>The same</td></tr>
+<tr><th scope="row">The opponent's guard goes up</th><td>Two hard, level knocks</td><td>Ticks tell the side</td></tr>
+<tr><th scope="row">The opponent's guard goes down</th><td>One hard knock</td><td>Ticks tell the side</td></tr>
+<tr><th scope="row">Your quick step</th><td>A rush of air that rises</td><td>The same</td></tr>
+<tr><th scope="row">The edge of the mat</th><td>A low thud</td><td>The same</td></tr>
+<tr><th scope="row">The opponent is in your way</th><td>Two low bumps</td><td>The same</td></tr>
+<tr><th scope="row">Not yet: you are still busy</th><td>A tiny low buzz</td><td>The same</td></tr>
+<tr><th scope="row">Too tired for that</th><td>Two falling buzzes</td><td>The same</td></tr>
+<tr><th scope="row">Your energy is below 25</th><td>Your heart. It beats faster as you get more tired.</td><td>The same</td></tr>
+<tr><th scope="row">Low</th><td>A growl, in windups and when someone changes height</td><td>The same</td></tr>
+<tr><th scope="row">High</th><td>A thin trembling whistle</td><td>The same</td></tr>
+<tr><th scope="row">Both at once: no point</th><td>Two bells that do not fit together</td><td>The same</td></tr>
+<tr><th scope="row">Someone left the mat</th><td>A referee's whistle</td><td>The same</td></tr>
+<tr><th scope="row">Get ready, and go</th><td>Two low notes, then a bell</td><td>The same</td></tr>
+<tr><th scope="row">10, 5, 3, 2 and 1 seconds left</th><td>A tick</td><td>The same</td></tr>
+<tr><th scope="row">The end of a round</th><td>The bell, three times</td><td>The same</td></tr></tbody></table>
+<p>While a windup sounds, the opponent's other sounds are quiet, so nothing hides it. A windup always lasts exactly as long as the real one. If you stop it with a tag, its sound stops too.</p>
+<h3 id="getting-in-reach">Getting in reach</h3>
+<ol><li>Move until the tap does not bend. Now you are in the same row.</li>
+<li>Walk to the side it comes from, until you hear one bell.</li>
+<li>Press Z from there. It is worth 2 points, but your opponent hears it too, and may step away or guard.</li>
+<li>If they come closer, you hear two bells. Then Space is quicker.</li></ol>
+<h3 id="guarding">Guarding</h3>
+<p>Your guard lasts up to 1.2 seconds, but needs 0.15 seconds to go up. So press X early rather than late. On the easy level, press it as soon as you hear the rising sound of a quick tag. For the long tag, wait for its second beat.</p>
+<p>After you stop a tag, or after one misses, the other side needs a moment. Two clacks mean: now!</p>
+<h3 id="low-and-high">Low and high</h3>
+<p>Learn the simple moves first. With the advanced moves, every windup is a growl for low or a whistle for high. Press Q or E first, and then X. If you already are at the right height, X is enough. The opponent's height is told by the sound when it changes, and P tells it when you ask.</p>
+<h3 id="resting">Resting</h3>
+<p>Your heart tells you that your energy is low. Step away with C, and stand still or walk. Do not touch or guard for a few seconds. P tells how much you have.</p>
+<h3 id="exercises">Exercises</h3>
+<ol><li><strong>Point at it.</strong> In Moving around, say where the opponent is, then press L.</li>
+<li><strong>Only guard.</strong> In Sparring, do not tag at all. Stop five in a row.</li>
+<li><strong>One answer.</strong> In Sparring, guard, answer once with Space, and step away.</li>
+<li><strong>Without the pulse.</strong> Turn off Pulse of the opponent in Settings, and find them by their steps.</li></ol>
+<h3 id="left-and-right-with-one-ear-or-one-speaker">Left and right with one ear or one speaker</h3>
+<p>Choose mono under Speakers in Settings. Ticks then take the place of left and right:</p>
+<ul><li><strong>Low ticks before a sound:</strong> it is to the left.</li>
+<li><strong>High ticks after a sound:</strong> it is to the right.</li>
+<li><strong>How many ticks:</strong> one is near, two is farther, three is far.</li>
+<li><strong>No ticks:</strong> it is straight ahead.</li></ul>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Nothing you must react to is ever told by speech alone. When you ask a question during play, the game's sounds get softer for a moment so you can hear the answer.</p>
+<p>Settings, then Announcements, has three choices:</p>
+<ul><li><strong>Full:</strong> every result.</li>
+<li><strong>Short:</strong> fewer words.</li>
+<li><strong>Off:</strong> only what you must act on.</li></ul>
+<p>Backspace says the last message again.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds match the game, and that a scripted player can play using only the sounds. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-karate/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,22 @@
+# Changelog
+
+The version is in `main.py` and `pyproject.toml`, and a test checks that they
+match.
+
+## 1.0.0, 25 December 2026
+
+The first version. The automatic tests pass, but blind players have not tested
+it yet, and their reports are very welcome.
+
+- A tournament against four opponents at three levels, and matches for two who
+  take turns
+- Quick and long tags, a guard, quick steps and energy
+- Bouts to 5 points, with a return to the start after each one
+- Advanced moves: low, high and feints
+- A scripted player can win by ear alone
+- Speech through JAWS, NVDA, other screen readers or Windows
+- Stereo, or mono with ticks to count
+- Practice, sound lessons and a sound quiz
+- An opening announcement and the script that makes it
+- A Windows installer
+- Open source under the MIT License
