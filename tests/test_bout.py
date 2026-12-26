@@ -456,19 +456,18 @@ def test_practice_says_how_early_or_late_you_were(app):
 
 
 def test_every_kind_of_match_starts_and_draws(app):
-    for page in ("Main menu", "Custom match", "Practice"):
-        for line in main.App.PAGES[page]:
-            if line in app.actions():
-                app.leave_game()
-                app.page, app.choice = page, main.App.PAGES[page].index(line)
-                app.key(pygame.K_RETURN)
-                assert app.page == "game", line
-                press(app, pygame.K_SPACE)
-                for _ in range(8):
-                    run_for(app, 0.4)
-                    app.draw()
-                app.start_again()
-                assert app.game.ticks == 0
+    for line in [*main.App.GAMES[main.EXTENDED],
+                 *main.App.PAGES[main.DRILLS]]:
+        if line in app.actions():
+            app.leave_game()
+            app.actions()[line]()
+            assert app.page == "game", line
+            press(app, pygame.K_SPACE)
+            for _ in range(8):
+                run_for(app, 0.4)
+                app.draw()
+            app.start_again()
+            assert app.game.ticks == 0
 
 
 def test_directions_have_the_right_names():

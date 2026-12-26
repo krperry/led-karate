@@ -6,10 +6,10 @@ other, and playing by ear is not an easier game.
 
 ## The first ten minutes
 
-1. In the main menu, open Practice, then Learn the sounds. Play the opponent's
+1. In the main menu, open Help, then Learn the sounds. Play the opponent's
    pulse, and then the windups.
-2. Open Moving around. Press Space. Walk until you are in reach, and then
-   around. L tells where your opponent is.
+2. In Options, open Practice, then Moving around. Press Space. Walk until you
+   are in reach, and then around. L tells where your opponent is.
 3. Open Scoring, and tag the opponent.
 4. Open Reading one windup. It is the same one, again and again. Press X just
    before the sound ends. You hear how early or late you were.

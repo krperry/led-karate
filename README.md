@@ -22,7 +22,7 @@ and use:
 It speaks through JAWS, NVDA or another running screen reader, and uses
 Windows speech if there is none.
 
-New to the game? Open Practice, then Learn the sounds.
+New to the game? Open Help, then Learn the sounds.
 [ACCESSIBILITY.md](ACCESSIBILITY.md) teaches the whole game by ear.
 
 ## How to play
@@ -111,6 +111,17 @@ They follow the same rules as you, pay the same energy, and react only to what
 you can be seen and heard doing. Before they react, they need between 0.25 and
 0.5 seconds, depending on the level. They do not know which keys you press.
 
+## Choose a game
+
+The main menu has these lines, in this order:
+
+1. **Play** starts the chosen game at once.
+2. **Game** chooses which one that is.
+3. **Options** has the choices of the custom match and the practice.
+4. **High scores**, **Settings** and **Help** come last.
+
+The game remembers what you chose, also the next time you start it.
+
 ## Kinds of matches
 
 - **Fight the computer:** the first opponent, standard level.
@@ -121,8 +132,8 @@ you can be seen and heard doing. Before they react, they need between 0.25 and
   better result wins.
 - **Custom match:** difficulty, opponent, moves, and more: bouts and their
   length.
-- **Practice:** moving around, scoring, reading one windup, reading mixed
-  windups, and sparring. There are no clocks.
+- **Practice**, in Options: moving around, scoring, reading one windup,
+  reading mixed windups, and sparring. There are no clocks.
 
 ## Settings
 
@@ -197,6 +208,7 @@ line](https://cli.github.com/).
 - `bout.py`: keys, words and use of sounds that all duels share
 - `cues.py` and `arena.py`: sounds and drawing that all duels share
 - `engine.py`: the steady clock under the rules
+- `gamemenu.py`: the main menu, with the games and their options
 - `main.py`: this game's keys, words and use of sounds
 - `shell.py`: menus, speech, settings and the window
 - `sounds.py` and `waves.py`: every sound, made from arithmetic
