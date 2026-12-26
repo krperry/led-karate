@@ -128,12 +128,26 @@ The game remembers what you chose, also the next time you start it.
 - **Easy match:** the same opponent with slower windups.
 - **Challenging match:** the hardest opponent, with the advanced moves.
 - **Career:** one opponent after the other, until you lose. It gets harder.
-- **Two players:** both fight the same opponent, one after the other. The
+- **Two players, one after the other:** both fight the same opponent. The
   better result wins.
 - **Custom match:** difficulty, opponent, moves, and more: bouts and their
   length.
 - **Practice**, in Options: moving around, scoring, reading one windup,
   reading mixed windups, and sparring. There are no clocks.
+
+## Options
+
+The Custom match and the match for two players use these. Practice uses the
+Difficulty and the Moves. The other matches have settings of their own.
+
+- **Difficulty:** easy; standard; challenging. At first easy.
+- **Opponent:** Even Tide; Swift Ember; Still Cedar; Wild Comet. At first Even
+  Tide.
+- **Moves:** simple; advanced. At first simple.
+- **Bouts:** 1, 3 or 5. At first 3.
+- **Seconds in a bout:** 60, 90 or 120. At first 90.
+- **Practice:** Moving around; Scoring; Reading one windup; Reading mixed
+  windups; Sparring; Practice guide.
 
 ## Settings
 
