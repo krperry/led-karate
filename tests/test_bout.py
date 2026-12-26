@@ -455,6 +455,22 @@ def test_practice_says_how_early_or_late_you_were(app):
     assert app.score_text() == "You answered 1 of 2 windups."
 
 
+def test_a_guard_before_the_windup_is_early_and_no_error(app):
+    app.start(Rules("easy", drill="signal"), seed=1)
+    press(app, pygame.K_SPACE)
+    while app.game.state != LIVE:
+        app.update(0.01)
+    me = app.game.fighters[0]
+    for _ in range(6000):                # up again whenever it can be
+        if me.phase == IDLE and me.guard_wait <= 0:
+            app.key_up(pygame.K_x)
+            app.key(pygame.K_x)
+        app.update(0.01)
+    judged = [text for text in app.spoken if text.startswith(
+        ("Blocked", "Too early", "You did not", "A little"))]
+    assert judged and "You did not guard." not in judged
+
+
 def test_every_kind_of_match_starts_and_draws(app):
     for line in [*main.App.GAMES[main.EXTENDED],
                  *main.App.PAGES[main.DRILLS]]:
