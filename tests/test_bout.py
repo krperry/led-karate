@@ -121,7 +121,9 @@ def test_asking_never_changes_the_match(app):
     name = app.game.style.title
     app.game.score, app.game.clock = [3, 2], 41.0
     keys = {pygame.K_s: f"You 3, {name} 2.",
+            pygame.K_d: f"{name}: 3 columns right.",
             pygame.K_l: f"{name}: 3 columns right.",
+            pygame.K_g: "You are ready",
             pygame.K_p: "You are ready", pygame.K_t: "41 seconds left.",
             pygame.K_k: "You: 0 of 0 scored"}
     if app.HIGHER != pygame.K_e:

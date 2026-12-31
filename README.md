@@ -49,11 +49,11 @@ New to the game? Open Help, then Learn the sounds.
 | V | A feint, with the advanced moves |
 | Q and E | Low and high, with the advanced moves |
 | S | Score |
-| L | Where your opponent is, which of your touches reaches, and where you are |
-| P | What both are doing and their energy |
+| D | Where your opponent is, which of your touches reaches, and where you are |
+| G | What both are doing and their energy |
 | T | Time left |
 | K | Numbers of this match |
-| Backspace | The last message again |
+| Backspace, or Grave (`) | The last message again |
 | F1 | What to do now. Press it again for the full help page. |
 | Escape | Stop the match and open the game menu |
 

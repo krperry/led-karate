@@ -9,7 +9,7 @@ other, and playing by ear is not an easier game.
 1. In the main menu, open Help, then Learn the sounds. Play the opponent's
    pulse, and then the windups.
 2. In Options, open Practice, then Moving around. Press Space. Walk until you
-   are in reach, and then around. L tells where your opponent is.
+   are in reach, and then around. D tells where your opponent is.
 3. Open Scoring, and tag the opponent.
 4. Open Reading one windup. It is the same one, again and again. Press X just
    before the sound ends. You hear how early or late you were.
@@ -91,17 +91,17 @@ clacks mean: now!
 Learn the simple moves first. With the advanced moves, every windup is a growl
 for low or a whistle for high. Press Q or E first, and then X. If you already
 are at the right height, X is enough. The opponent's height is told by the
-sound when it changes, and P tells it when you ask.
+sound when it changes, and G tells it when you ask.
 
 ## Resting
 
 Your heart tells you that your energy is low. Step away with C, and stand
-still or walk. Do not touch or guard for a few seconds. P tells how much you
+still or walk. Do not touch or guard for a few seconds. G tells how much you
 have.
 
 ## Exercises
 
-1. **Point at it.** In Moving around, say where the opponent is, then press L.
+1. **Point at it.** In Moving around, say where the opponent is, then press D.
 2. **Only guard.** In Sparring, do not tag at all. Stop five in a row.
 3. **One answer.** In Sparring, guard, answer once with Space, and step away.
 4. **Without the pulse.** Turn off Pulse of the opponent in Settings, and find
@@ -130,7 +130,7 @@ Settings, then Announcements, has three choices:
 - **Short:** fewer words.
 - **Off:** only what you must act on.
 
-Backspace says the last message again.
+Backspace or Grave, the key above Tab, says the last message again.
 
 ## If something is wrong
 
